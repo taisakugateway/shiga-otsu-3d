@@ -44,6 +44,8 @@ button{min-height:44px;border:0;background:none;padding:0 14px;cursor:pointer;wh
 #dlg{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(460px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;background:#fff;border-top:8px solid var(--blue);padding:20px 24px;z-index:5}#dlg.on{display:block}
 #dlg h2{margin:0 0 8px;font-size:28px;line-height:1.2;font-weight:900}#dlg p{margin:0 0 8px}#dlg ul{margin:0 0 8px;padding-left:1.2em}#dlg div{display:flex;gap:8px;margin-top:14px}#dlg button{background:#e6edf2}#dlg button:first-child{background:var(--blue);color:#fff;flex:1 1 auto}
 #omi{position:absolute;right:16px;top:74px;width:min(330px,calc(100% - 32px));background:#fff;border-left:8px solid #1f8a70;padding:8px 14px 10px;visibility:hidden;font-size:15px;line-height:1.5}#omi.on{visibility:visible}#omi b{display:block;font-size:20px;font-weight:900}#omi p{margin:0}#omB{color:#13705a}
+#guide{position:absolute;right:16px;bottom:calc(var(--dock,100px) + 92px);display:flex;align-items:center;gap:8px;background:#fff;color:#13705a;padding:0 14px 0 10px;min-height:44px;font-weight:700;visibility:hidden}#guide.on{visibility:visible}#guide svg{width:26px;height:26px;flex:none}#guide span{color:var(--ink)}#omi i{font-style:normal;font-weight:700;font-size:14px;color:#b8420a}#omi i:empty{display:none}
+#dlg div.omg{display:block;margin-top:4px}.omg h3{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 0;font-size:18px;font-weight:900}.omg h3 span{font-size:14px;font-weight:700;color:#13705a}#dlg div.om button.got{background:#d9ece5}
 #dlg div.om{display:grid;gap:6px;margin-top:8px}#dlg .om button,#dlg .om button:first-child{display:flex;gap:10px;align-items:baseline;text-align:left;white-space:normal;background:#eef3f1;color:var(--ink);padding:8px 12px}.om b{flex:0 0 8.4em}.om span{font-weight:500;font-size:14px}
 #omi a,#dlg a{display:inline-block;padding:8px 0;color:#005a9e;font-weight:700;text-underline-offset:3px}#omi a::after,#dlg a::after{content:" ↗"}#omi a{padding:6px 0 0}
 #cam{position:absolute;right:16px;bottom:calc(var(--dock,100px) + 16px);width:60px;height:60px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #0005;padding:0;display:grid;place-items:center}.game #cam{display:none}#cam svg{width:30px;height:30px}
@@ -64,7 +66,8 @@ button{min-height:44px;border:0;background:none;padding:0 14px;cursor:pointer;wh
 <h2>出典</h2><p>建物・道路・線路：<a href="https://overturemaps.org">Overture Maps</a>、© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>（ODbL）。標高：<a href="https://registry.opendata.aws/terrain-tiles/">AWS Terrain Tiles</a>。外観の参考：<a href="https://commons.wikimedia.org/wiki/Category:%C5%8Ctsu_Station">Wikimedia Commonsの大津駅の写真</a>。写真はこのページに含めていません。</p></div></details>
 <div id="stick" aria-hidden="true"><i></i></div>
 <button id="cam" aria-label="写真を撮る" title="写真を撮る（P）"><svg viewBox="0 0 24 24" fill="none" stroke="#14202b" stroke-width="2" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4" fill="#0067b3" stroke="none"/></svg></button>
-<aside id="omi" aria-live="polite"><b></b><p></p></aside>
+<button id="guide" aria-label="まだ見つけていない名物の方向。押すと一覧"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 18-7-4-7 4z" fill="currentColor"/></svg><span></span></button>
+<aside id="omi" aria-live="polite"><i></i><b></b><p></p></aside>
 <div id="fade"></div><div id="msg" role="status"></div>
 <nav class="dock"><div class="row" id="walkbar"><button id="play">一時停止</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="歩く位置"><span id="where"></span></div>
 <div class="row" id="freebar"><span id="hint">WASD・矢印キーで移動、ドラッグで見回す</span></div>
